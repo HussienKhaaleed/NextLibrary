@@ -1,5 +1,14 @@
 # NextLibrary - Full-Stack Book Management System
 
+<div align="center">
+  
+![Next.js](https://img.shields.io/badge/Next.js-15.5-black?style=for-the-badge&logo=next.js)
+![React](https://img.shields.io/badge/React-19.1-blue?style=for-the-badge&logo=react)
+![Material UI](https://img.shields.io/badge/Material_UI-7.3-blue?style=for-the-badge&logo=mui)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css)
+
+</div>
+
 A modern full-stack web application built with Next.js App Router to browse, manage, and explore a collection of books. This project leverages Next.js' integrated backend capabilities to provide a complete solution with API routes and frontend components.
 
 ## 📚 Features
@@ -68,8 +77,8 @@ A modern full-stack web application built with Next.js App Router to browse, man
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/yourusername/bookshelf.git
-   cd bookshelf
+   git clone https://github.com/HussienKhaaleed/NextLibrary.git
+   cd NextLibrary
    ```
 
 2. Install dependencies
@@ -119,13 +128,6 @@ This integrated API system allows the application to function as a complete full
 - **Error Handling** - Robust error handling with user-friendly notifications
 - **Material UI Integration** - Modern UI components with custom styling
 - **Responsive Design** - Adapts to different screen sizes and devices
-
-
-## 🙏 Acknowledgments
-
-- Book covers and information from [Project Gutenberg](https://www.gutenberg.org/)
-- Icon library from [Heroicons](https://heroicons.com/)
-- Design inspiration from [Dribbble](https://dribbble.com/)
 
 
 
